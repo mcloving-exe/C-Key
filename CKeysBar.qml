@@ -4,6 +4,7 @@ import Quickshell
 import qs.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 // La barra en si: la mete el daemon dentro de su PanelWindow.
 Item {
@@ -74,7 +75,7 @@ Item {
                     }
                 }
 
-                DankIcon {
+                DIcon {
                     visible: bar.showIcons
                     Layout.alignment: Qt.AlignHCenter
                     name: "light_mode"
@@ -118,7 +119,7 @@ Item {
                     }
                 }
 
-                DankIcon {
+                DIcon {
                     visible: bar.showIcons
                     Layout.alignment: Qt.AlignHCenter
                     name: "volume_up"
